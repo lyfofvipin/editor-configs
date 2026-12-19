@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Audacity (Tuned)
+Comment=Audacity AppImage with local performance config
+Exec=/home/your_username/Documents/media-editor-configs/launchers/audacity-tuned.sh %F
+Icon=audacity
+Terminal=false
+Categories=AudioVideo;Audio;AudioVideoEditing;
+MimeType=application/x-audacity-project;application/x-audacity-project+sqlite3;audio/basic;audio/x-aiff;audio/x-wav;
+StartupWMClass=audacity

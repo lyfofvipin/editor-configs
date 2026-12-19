@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Kdenlive (Tuned)
+Comment=Kdenlive AppImage with local performance config
+Exec=/home/your_username/Documents/media-editor-configs/launchers/kdenlive-tuned.sh %F
+Icon=kdenlive
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+MimeType=application/x-kdenlive;application/mlt+xml;
+StartupWMClass=kdenlive
