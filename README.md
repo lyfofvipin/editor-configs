@@ -2,6 +2,8 @@
 
 License: [MIT](LICENSE)
 
+Also includes **OBS Studio** profiles/scenes — see [`obs/README.md`](obs/README.md).
+
 Tuned for this machine:
 
 | Resource | Value |
@@ -26,10 +28,11 @@ Backups are in `backups/`.
 ### Option A — one-shot script (recommended)
 
 ```bash
-~/Documents/media-editor-configs/scripts/apply-configs.sh
+~/Documents/media-editor-configs/scripts/apply-configs.sh   # Kdenlive + Audacity
+~/Documents/media-editor-configs/obs/scripts/apply-obs.sh   # OBS (quit OBS first)
 ```
 
-Close Kdenlive and Audacity first, then re-open them.
+Close the apps first, then re-open them.
 
 ### Option B — manual copy
 
