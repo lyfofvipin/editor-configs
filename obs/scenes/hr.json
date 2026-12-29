@@ -96,7 +96,7 @@
             "id": "ffmpeg_source",
             "versioned_id": "ffmpeg_source",
             "settings": {
-                "local_file": "/home/your_username/Documents/YT/Stream/StartingSoon.mp4",
+                "local_file": "/home/user_name/Documents/YT/Stream/StartingSoon.mp4",
                 "looping": true
             },
             "mixers": 255,
@@ -134,7 +134,7 @@
             "id": "ffmpeg_source",
             "versioned_id": "ffmpeg_source",
             "settings": {
-                "local_file": "/home/your_username/Documents/YT/Stream/Be Right Back.mp4",
+                "local_file": "/home/user_name/Documents/YT/Stream/Be Right Back.mp4",
                 "looping": true
             },
             "mixers": 255,
@@ -172,7 +172,7 @@
             "id": "ffmpeg_source",
             "versioned_id": "ffmpeg_source",
             "settings": {
-                "local_file": "/home/your_username/Documents/YT/Stream/EndingSoon.mp4",
+                "local_file": "/home/user_name/Documents/YT/Stream/EndingSoon.mp4",
                 "looping": true
             },
             "mixers": 255,
@@ -248,7 +248,7 @@
             "id": "ffmpeg_source",
             "versioned_id": "ffmpeg_source",
             "settings": {
-                "local_file": "/home/your_username/Documents/YT/overlay.mp4",
+                "local_file": "/home/user_name/Documents/YT/overlay.mp4",
                 "looping": true
             },
             "mixers": 255,
@@ -285,7 +285,7 @@
             "versioned_id": "pipewire-desktop-capture-source",
             "settings": {
                 "undo_uuid": "5be98691-ca10-4460-87f3-840e764d33b0",
-                "RestoreToken": "MfGIttKW0RCBmz5IBkNPSw"
+                "RestoreToken": "MfGIttKW0RCBmz5IBkNPSw" # notsecret
             },
             "mixers": 0,
             "sync": 0,
@@ -493,7 +493,7 @@
                     "id": "mask_filter",
                     "versioned_id": "mask_filter_v2",
                     "settings": {
-                        "image_path": "/home/your_username/Documents/YT/camera.png",
+                        "image_path": "/home/user_name/Documents/YT/camera.png",
                         "type": "mask_color_filter.effect",
                         "opacity": 1
                     },

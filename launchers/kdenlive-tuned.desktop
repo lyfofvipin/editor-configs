@@ -2,7 +2,7 @@
 Type=Application
 Name=Kdenlive (Tuned)
 Comment=Kdenlive AppImage with local performance config
-Exec=/home/your_username/Documents/media-editor-configs/launchers/kdenlive-tuned.sh %F
+Exec=/home/user_name/Documents/media-editor-configs/launchers/kdenlive-tuned.sh %F
 Icon=kdenlive
 Terminal=false
 Categories=AudioVideo;Video;AudioVideoEditing;

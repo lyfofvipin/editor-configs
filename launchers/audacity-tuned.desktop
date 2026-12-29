@@ -2,7 +2,7 @@
 Type=Application
 Name=Audacity (Tuned)
 Comment=Audacity AppImage with local performance config
-Exec=/home/your_username/Documents/media-editor-configs/launchers/audacity-tuned.sh %F
+Exec=/home/user_name/Documents/media-editor-configs/launchers/audacity-tuned.sh %F
 Icon=audacity
 Terminal=false
 Categories=AudioVideo;Audio;AudioVideoEditing;

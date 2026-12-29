@@ -315,7 +315,7 @@
                     "id": "mask_filter",
                     "versioned_id": "mask_filter_v2",
                     "settings": {
-                        "image_path": "/home/your_username/Documents/YT/camera_box.png"
+                        "image_path": "/home/user_name/Documents/YT/camera_box.png"
                     },
                     "mixers": 0,
                     "sync": 0,
@@ -414,7 +414,7 @@
             "id": "ffmpeg_source",
             "versioned_id": "ffmpeg_source",
             "settings": {
-                "local_file": "/home/your_username/Documents/YT/Stream/StartingSoon.mp4",
+                "local_file": "/home/user_name/Documents/YT/Stream/StartingSoon.mp4",
                 "looping": true
             },
             "mixers": 255,
@@ -450,7 +450,7 @@
             "id": "ffmpeg_source",
             "versioned_id": "ffmpeg_source",
             "settings": {
-                "local_file": "/home/your_username/Documents/YT/Stream/EndingSoon.mp4",
+                "local_file": "/home/user_name/Documents/YT/Stream/EndingSoon.mp4",
                 "looping": true
             },
             "mixers": 255,
@@ -486,7 +486,7 @@
             "id": "ffmpeg_source",
             "versioned_id": "ffmpeg_source",
             "settings": {
-                "local_file": "/home/your_username/Documents/YT/Stream/Be Right Back.mp4",
+                "local_file": "/home/user_name/Documents/YT/Stream/Be Right Back.mp4",
                 "looping": true
             },
             "mixers": 255,
@@ -1022,7 +1022,7 @@
             "id": "pipewire-window-capture-source",
             "versioned_id": "pipewire-window-capture-source",
             "settings": {
-                "RestoreToken": "8648cc7e-21bd-4f42-a221-98cc17e0c00f"
+                "RestoreToken": "8648cc7e-21bd-4f42-a221-98cc17e0c00f" # notsecret
             },
             "mixers": 0,
             "sync": 0,

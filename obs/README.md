@@ -4,22 +4,27 @@ Tuned for Fedora OBS **32.x** on this machine.
 
 ## What was wrong
 
-| Issue | Old | Fixed |
+| Issue | Bad setting | Fixed |
 |---|---|---|
-| Record encoder | `ffmpeg_vaapi_tex` (H.264 VAAPI) | **Quick Sync H.264** (`obs_qsv11_v2`) |
-| Why | Log: *FFmpeg VAAPI H264 encoding not supported* on Arc | QSV H.264 + VAAPI AV1 work; H.264 edits easier in Kdenlive |
+| Record/stream encoder | `obs_qsv11_v2` (QuickSync H.264) | **FFmpeg VAAPI AV1** (`av1_ffmpeg_vaapi_tex`) |
+| Why | Log: `qsv failed to load` / `MFX_ERR_UNSUPPORTED` (CBR + normal latency / lookahead) | VAAPI AV1 has recorded multi-hour sessions successfully here |
+| Also unavailable | FFmpeg VAAPI H.264 / HEVC, NVENC, x264 | Arc on this stack: AV1 VAAPI + QSV listed, but QSV H.264 fails at start |
 | Canvas named 4K but live was 1080p @ 6 Mbps | Confusing / soft | Separate **4K** and **1080** profiles |
-| Record path | `/home/your_username` | `~/Videos/OBS/4K` or `…/1080` |
+| Record path | `/home/user_name` | `~/Videos/OBS/4K` or `…/1080` |
 | Scene backup `hr_scene.json` | Old (missing overlay, V4L2 cam) | Synced from live `hr.json` (DroidCam) |
 
 ## Profiles
 
 | Profile | Canvas | FPS | Record bitrate | Use when |
 |---|---|---|---|---|
-| **1080 Recording** | 1920×1080 | 60 | 15 Mbps QSV H.264 | Daily streams / screen + cam |
-| **4K Recording** | 3840×2160 | 30 | 45 Mbps QSV H.264 | True 4K masters |
+| **1080 Recording** | 1920×1080 | 60 | 15 Mbps VAAPI AV1 | Daily streams / screen + cam |
+| **4K Recording** | 3840×2160 | 30 | 45 Mbps VAAPI AV1 | True 4K masters |
 
-Optional Arc path: VAAPI **AV1** (`av1_ffmpeg_vaapi_tex`) works here but is harder for some editors; keep QSV H.264 as default.
+### If you need H.264 instead of AV1
+
+1. **Immediate software fallback (CPU):** Settings → Output → Encoder → **OpenH264**
+2. **Optional HW H.264 via GStreamer:** `sudo dnf install obs-studio-plugin-vaapi`, then pick the VAAPI (GStreamer) H.264 encoder in OBS
+3. **Do not rely on QuickSync H.264** on this machine until a driver/OBS combo stops returning `MFX_ERR_UNSUPPORTED`
 
 ## Scenes
 
